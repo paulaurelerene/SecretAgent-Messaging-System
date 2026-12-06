@@ -1,3 +1,82 @@
-# Header photograph
 
-Download the free photograph from https://www.pexels.com/photo/computer-server-in-data-center-room-17489163/ and save as `server-header.jpg` in this directory. The photo is by Panumas Nikhomkhai, under the [Pexels License](https://www.pexels.com/license/). The application crops the image to fit the header. The photograph itself is not bundled. The interface uses original Java2D line icons; no third-party icon files are required.
+# SecretAgent Messaging System
+
+A Java-based client-server messaging application that demonstrates TCP socket programming, message decryption, file handling, and graphical user interface development.
+
+## Project Overview
+
+This project was originally developed as an academic Java programming project and later enhanced with a modern cybersecurity-inspired graphical interface.
+
+The client sends encrypted messages to the server, where they are deciphered using a character-shift algorithm and returned to the client.
+
+## Features
+
+- Java TCP client-server communication
+- Character-shift message decryption
+- Modern dark-themed graphical interface
+- Text file selection
+- Side-by-side message panels
+- Server connection status
+- Save decrypted messages
+- Clear message fields
+- Background network processing
+- Exception handling
+
+## Technologies Used
+
+- Java
+- Java Swing
+- TCP/IP Sockets
+- Java File I/O
+- Visual Studio Code
+
+## Project Structure
+
+    SecretAgent-Messaging-System/
+    ├── src/
+    │   ├── SecretAgentServer.java
+    │   └── SecretAgentClientGUI.java
+    ├── assets/
+    │   └── server-header.jpg
+    ├── screenshots/
+    ├── .gitignore
+    └── README.md
+
+## How to Run
+
+Requirements: Java JDK 21 or compatible version.
+
+From the project root, compile the Java files:
+
+    javac -d out src/SecretAgentServer.java src/SecretAgentClientGUI.java
+
+Start the server:
+
+    java -cp out SecretAgentServer
+
+Open a second terminal and start the client:
+
+    java -cp out SecretAgentClientGUI
+
+The server runs on localhost using port 1236.
+
+## Example
+
+Encrypted message: >[bbe
+
+Decrypted message: Hello
+
+## Security Notice
+
+The character-shift cipher is intended for educational purposes and is not suitable for protecting sensitive information.
+
+## Future Improvements
+
+- Multiline message support
+- Multiple simultaneous client connections
+- Advanced encryption algorithms
+
+## Author
+
+Paul Aurele Rene
+Computer Programming and Analysis - Valencia College

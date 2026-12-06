@@ -9,6 +9,18 @@ This project was originally developed as an academic Java programming project an
 
 The client sends encrypted messages to the server, where they are deciphered using a character-shift algorithm and returned to the client.
 
+
+## Application Screenshots
+
+### Main Interface
+
+![Main Interface](screenshots/interface.png)
+
+### Message Decryption
+
+![Message Decryption](screenshots/decryption.png)
+
+
 ## Features
 
 - Java TCP client-server communication

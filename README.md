@@ -80,7 +80,10 @@ Decrypted message: Hello
 
 ## Security Notice
 
-The character-shift cipher is intended for educational purposes and is not suitable for protecting sensitive information.
+The application is intended for local educational use.
+It does not provide secure network transport or
+production-grade encryption.
+
 
 ## Future Improvements
 
